@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Deal With It",
+  "version": "2.0",
+  "description": "Tracks tabs and once a day lets you review and manage tabs older than a set time.",
+  "permissions": ["tabs", "storage", "bookmarks", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

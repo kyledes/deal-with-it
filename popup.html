@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dealing With It</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        margin: 10px;
+      }
+      h2 {
+        margin-top: 0;
+      }
+      .tab-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 5px;
+      }
+      .title {
+        flex: 1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      button {
+        margin-left: 5px;
+      }
+      #batchActions {
+        margin-bottom: 10px;
+        display: flex;
+        gap: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Tabs to Deal With</h2>
+    <div id="batchActions" style="display: none">
+      <button id="bookmarkAll">🔖 Bookmark All</button>
+      <button id="closeAll">❌ Close All</button>
+      <button id="archiveAll">📦 Archive All</button>
+    </div>
+    <div id="tabList"></div>
+    <p id="none" style="display: none">No old tabs to review 🎉</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
